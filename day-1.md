@@ -10,5 +10,5 @@
 1. Step 2
 1. Step 3
 <h2>Task List</h2>
-- [x]This Task is complete
-- [] This Task is not complete
+- [ ]This Task is complete
+- [ ] This Task is not complete
